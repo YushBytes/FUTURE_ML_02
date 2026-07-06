@@ -1,0 +1,1201 @@
+ticket_id,text,category,priority
+TKT-1374,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-2169,How many team members can I add on the Business plan?,General Query,Medium
+TKT-1520,The webhook I configured is not receiving any events.,Technical Issue,Medium
+TKT-1003,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1218,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1972,How long does it take to process a refund?,General Query,High
+TKT-1604,I want to delete my account and all associated data permanently.,Account,High
+TKT-1379,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,High
+TKT-2005,How do I export my data in CSV format?,General Query,Medium
+TKT-2025,What are your customer support hours?,General Query,Low
+TKT-1608,I need to add multiple payment methods to my account.,Account,High
+TKT-2033,What programming languages does your API support?,General Query,Low
+TKT-1243,Can you explain the unexpected charge of $19 on my account?,Billing,Low
+TKT-1570,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1694,I need to change the email address associated with my account.,Account,Low
+TKT-2084,Does your platform support dark mode?,General Query,Low
+TKT-1091,I need to update my credit card details to avoid service interruption.,Billing,Low
+TKT-1236,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,High
+TKT-1404,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1340,Video uploads are stuck at 0% and never complete.,Technical Issue,High
+TKT-1315,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-2002,What is your data retention policy?,General Query,Low
+TKT-1002,Can you explain the unexpected charge of $49 on my account?,Billing,Medium
+TKT-1546,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-1174,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-1836,My account has been suspended without any explanation. Please review.,Account,Medium
+TKT-1061,My invoice shows an incorrect amount. I should have been billed 299 but was charged 198.,Billing,High
+TKT-1613,I need to change my username. Is that possible?,Account,Medium
+TKT-1252,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-1758,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-2093,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1368,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-2041,Does your platform support dark mode?,General Query,Medium
+TKT-1526,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Low
+TKT-1401,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Low
+TKT-2116,How do I contact a human support agent?,General Query,Low
+TKT-2104,How do I export my data in CSV format?,General Query,Medium
+TKT-2014,Do you offer any student or non-profit discounts?,General Query,Medium
+TKT-2094,What are your customer support hours?,General Query,Low
+TKT-1355,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-1208,My invoice shows an incorrect amount. I should have been billed 199 but was charged 198.,Billing,Medium
+TKT-1695,I want to upgrade my plan from Basic to Professional.,Account,High
+TKT-1721,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1266,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-1910,What is your data retention policy?,General Query,High
+TKT-1901,How long does it take to process a refund?,General Query,Low
+TKT-1543,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1657,I need to change my username. Is that possible?,Account,High
+TKT-1072,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1660,I need to merge two accounts — one personal and one business.,Account,Medium
+TKT-2028,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1444,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1341,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1524,Data sync between my devices stopped working 3 days ago.,Technical Issue,Medium
+TKT-2163,What is your data retention policy?,General Query,Low
+TKT-1232,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-1338,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1868,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-1443,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-1810,I want to delete my account and all associated data permanently.,Account,High
+TKT-1463,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-2144,How do I contact a human support agent?,General Query,High
+TKT-1927,How long does it take to process a refund?,General Query,Low
+TKT-2054,Do you have a mobile app for Android?,General Query,Low
+TKT-1095,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1115,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Medium
+TKT-1328,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1893,I need to change the email address associated with my account.,Account,High
+TKT-1793,I need to change the email address associated with my account.,Account,High
+TKT-1516,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-2101,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-2071,Can I use your service in multiple countries simultaneously?,General Query,Medium
+TKT-1209,I'm being charged for a service I never signed up for. Please investigate.,Billing,High
+TKT-1275,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-1085,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Medium
+TKT-2186,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1674,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1866,I need to change my username. Is that possible?,Account,Low
+TKT-1136,I need to update my credit card details to avoid service interruption.,Billing,Medium
+TKT-1428,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1792,I need to add multiple payment methods to my account.,Account,Medium
+TKT-1906,Can I use your service in multiple countries simultaneously?,General Query,Medium
+TKT-2196,What are your customer support hours?,General Query,Low
+TKT-1837,I need to set up SSO (Single Sign-On) for my organization account.,Account,Low
+TKT-1751,How do I add a team member to my account?,Account,Low
+TKT-1956,Does your platform support dark mode?,General Query,High
+TKT-1151,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1601,I need to change my username. Is that possible?,Account,Low
+TKT-1587,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-2029,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1978,Is there an offline mode available?,General Query,Low
+TKT-1392,Video uploads are stuck at 0% and never complete.,Technical Issue,High
+TKT-1350,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-1059,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-1549,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1971,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1238,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Medium
+TKT-1729,I need to merge two accounts — one personal and one business.,Account,High
+TKT-2149,Does your platform support dark mode?,General Query,Low
+TKT-1639,I'm locked out of my account after too many failed login attempts.,Account,Medium
+TKT-1961,What is your data retention policy?,General Query,Medium
+TKT-1560,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-1090,Why was I charged a late fee? I paid on time.,Billing,High
+TKT-2153,Is there an offline mode available?,General Query,Low
+TKT-1960,How do I export my data in CSV format?,General Query,Low
+TKT-1947,What are the differences between the Basic and Pro plans?,General Query,Medium
+TKT-1015,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1626,I need to change my username. Is that possible?,Account,High
+TKT-1769,Can I downgrade my subscription without losing my data?,Account,High
+TKT-1396,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1850,I need to add multiple payment methods to my account.,Account,High
+TKT-1822,I need to merge two accounts — one personal and one business.,Account,Medium
+TKT-1651,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-1262,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1019,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1826,I want to upgrade my plan from Basic to Professional.,Account,Medium
+TKT-1492,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1949,How do I export my data in CSV format?,General Query,Low
+TKT-2174,How do I export my data in CSV format?,General Query,Low
+TKT-1304,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-1832,My account has been suspended without any explanation. Please review.,Account,Medium
+TKT-1055,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1447,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1213,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1819,I need to change my username. Is that possible?,Account,High
+TKT-1964,Can I integrate your service with Zapier?,General Query,Medium
+TKT-1201,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-1408,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Medium
+TKT-1525,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1429,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Low
+TKT-1363,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-1206,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1600,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1349,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1747,Please provide all the data stored about me under GDPR request.,Account,Low
+TKT-1797,Please help me transfer my account to a different owner.,Account,Medium
+TKT-1796,Please help me transfer my account to a different owner.,Account,High
+TKT-1720,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1979,Do you have a mobile app for Android?,General Query,Medium
+TKT-1152,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1264,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-1271,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-1301,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1134,Can you explain the unexpected charge of $29 on my account?,Billing,Medium
+TKT-1284,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-2160,How do I export my data in CSV format?,General Query,Medium
+TKT-1663,I need to merge two accounts — one personal and one business.,Account,Low
+TKT-1147,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1843,How do I add a team member to my account?,Account,High
+TKT-1285,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1457,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1857,How do I add a team member to my account?,Account,Low
+TKT-1571,The mobile app freezes on the home screen after the latest update.,Technical Issue,High
+TKT-1605,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-1064,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Low
+TKT-1118,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-1084,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1210,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Low
+TKT-1965,Is there an offline mode available?,General Query,Low
+TKT-1113,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Low
+TKT-1327,Data sync between my devices stopped working 3 days ago.,Technical Issue,Medium
+TKT-1812,I need to change the email address associated with my account.,Account,High
+TKT-1564,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,High
+TKT-1579,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1625,I need to change my username. Is that possible?,Account,Low
+TKT-2090,What is your data retention policy?,General Query,Low
+TKT-1984,What are your customer support hours?,General Query,Low
+TKT-1004,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-1337,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1771,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1894,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1050,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1877,Can I downgrade my subscription without losing my data?,Account,Medium
+TKT-1813,How do I add a team member to my account?,Account,Low
+TKT-1122,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-1719,Can you reset my two-factor authentication? I lost my phone.,Account,Medium
+TKT-1584,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Medium
+TKT-2140,Can I integrate your service with Zapier?,General Query,Low
+TKT-1298,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1495,Data sync between my devices stopped working 3 days ago.,Technical Issue,Medium
+TKT-1926,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-2194,How long does it take to process a refund?,General Query,Low
+TKT-1675,How do I add a team member to my account?,Account,High
+TKT-1898,Please help me transfer my account to a different owner.,Account,High
+TKT-1700,I need to merge two accounts — one personal and one business.,Account,Low
+TKT-1418,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1501,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-2008,How do I export my data in CSV format?,General Query,Low
+TKT-1998,What programming languages does your API support?,General Query,Low
+TKT-2046,How do I export my data in CSV format?,General Query,Low
+TKT-1650,My account has been suspended without any explanation. Please review.,Account,Medium
+TKT-1830,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1153,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-2000,What is your data retention policy?,General Query,Medium
+TKT-1883,I need to add multiple payment methods to my account.,Account,High
+TKT-1321,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-1811,Please help me transfer my account to a different owner.,Account,Medium
+TKT-1693,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1619,I need to merge two accounts — one personal and one business.,Account,High
+TKT-1853,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1789,Please help me transfer my account to a different owner.,Account,Low
+TKT-1527,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1225,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1034,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1617,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-2055,Do you offer any student or non-profit discounts?,General Query,Medium
+TKT-1200,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Low
+TKT-1518,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,Medium
+TKT-1860,I need to set up SSO (Single Sign-On) for my organization account.,Account,High
+TKT-1631,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1952,Is there an offline mode available?,General Query,Medium
+TKT-1211,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1779,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1427,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-1326,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,Medium
+TKT-1582,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1934,How do I export my data in CSV format?,General Query,Low
+TKT-1710,I want to upgrade my plan from Basic to Professional.,Account,High
+TKT-1265,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1348,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,High
+TKT-1798,I want to upgrade my plan from Basic to Professional.,Account,Medium
+TKT-2182,How do I contact a human support agent?,General Query,Low
+TKT-1215,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,High
+TKT-1343,The webhook I configured is not receiving any events.,Technical Issue,Medium
+TKT-2143,What is your data retention policy?,General Query,Low
+TKT-1970,What programming languages does your API support?,General Query,High
+TKT-1858,I want to upgrade my plan from Basic to Professional.,Account,High
+TKT-1805,Can I downgrade my subscription without losing my data?,Account,Low
+TKT-1143,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-2085,Does your platform support dark mode?,General Query,Low
+TKT-1588,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1474,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1145,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1737,I need to change the email address associated with my account.,Account,High
+TKT-1038,I cancelled my plan but still got billed. This is unacceptable.,Billing,High
+TKT-1842,I need to change my username. Is that possible?,Account,Medium
+TKT-2172,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-2099,Do you offer any student or non-profit discounts?,General Query,High
+TKT-1314,Notifications are not being sent to my email even though they're enabled.,Technical Issue,Medium
+TKT-2097,Can I integrate your service with Zapier?,General Query,Low
+TKT-1891,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1380,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1880,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1994,How many team members can I add on the Business plan?,General Query,Low
+TKT-1968,Can I integrate your service with Zapier?,General Query,Low
+TKT-1253,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Low
+TKT-1982,How long does it take to process a refund?,General Query,High
+TKT-1052,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1410,The webhook I configured is not receiving any events.,Technical Issue,Medium
+TKT-1684,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1576,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,High
+TKT-1425,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-1658,My account was hacked — please help me secure it immediately.,Account,High
+TKT-2034,How many team members can I add on the Business plan?,General Query,Low
+TKT-1053,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-1421,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1230,My invoice shows an incorrect amount. I should have been billed 299 but was charged 58.,Billing,Medium
+TKT-1169,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Low
+TKT-1515,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-2118,How do I contact a human support agent?,General Query,High
+TKT-1558,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,Medium
+TKT-1124,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1484,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,High
+TKT-1460,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1881,I need to change the email address associated with my account.,Account,High
+TKT-1610,I need to change the email address associated with my account.,Account,Low
+TKT-2135,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-1286,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1902,What is your data retention policy?,General Query,Low
+TKT-1078,I need to update my credit card details to avoid service interruption.,Billing,Medium
+TKT-1709,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1144,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1704,I'm locked out of my account after too many failed login attempts.,Account,Medium
+TKT-1313,Notifications are not being sent to my email even though they're enabled.,Technical Issue,High
+TKT-1507,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-2197,Can I integrate your service with Zapier?,General Query,Low
+TKT-2040,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-1476,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1121,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1939,How do I contact a human support agent?,General Query,Medium
+TKT-1957,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1181,Can you explain the unexpected charge of $299 on my account?,Billing,Medium
+TKT-1178,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-1804,Can you reset my two-factor authentication? I lost my phone.,Account,Medium
+TKT-1996,Can I integrate your service with Zapier?,General Query,Low
+TKT-1490,Two-factor authentication is not working. The code is always invalid.,Technical Issue,Medium
+TKT-1251,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1874,I need to add multiple payment methods to my account.,Account,Low
+TKT-1436,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Medium
+TKT-2168,What programming languages does your API support?,General Query,Low
+TKT-2130,How many team members can I add on the Business plan?,General Query,Low
+TKT-2023,Does your platform support dark mode?,General Query,Low
+TKT-1342,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,High
+TKT-1394,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Low
+TKT-1912,Does your platform support dark mode?,General Query,Medium
+TKT-2128,Can I integrate your service with Zapier?,General Query,Low
+TKT-1473,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-1096,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1955,Is there an offline mode available?,General Query,Low
+TKT-1580,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Low
+TKT-1727,I want to upgrade my plan from Basic to Professional.,Account,High
+TKT-1551,The search functionality returns no results even for exact matches.,Technical Issue,Medium
+TKT-1595,Two-factor authentication is not working. The code is always invalid.,Technical Issue,Medium
+TKT-1538,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Medium
+TKT-2189,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1119,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1566,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1754,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-1849,I need to change my username. Is that possible?,Account,Medium
+TKT-1928,How do I contact a human support agent?,General Query,Medium
+TKT-1637,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-2068,What is your data retention policy?,General Query,Medium
+TKT-1199,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-1736,I need to add multiple payment methods to my account.,Account,Low
+TKT-1005,I'm being charged for a service I never signed up for. Please investigate.,Billing,High
+TKT-1673,How do I add a team member to my account?,Account,High
+TKT-1851,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-2156,What is your data retention policy?,General Query,Low
+TKT-1913,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-2181,Do you offer any student or non-profit discounts?,General Query,Medium
+TKT-1146,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1031,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1088,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1131,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-2053,What is your data retention policy?,General Query,Low
+TKT-1788,Please help me transfer my account to a different owner.,Account,Medium
+TKT-2016,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1786,I need to change my username. Is that possible?,Account,Medium
+TKT-2173,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1577,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1319,Video uploads are stuck at 0% and never complete.,Technical Issue,High
+TKT-1717,I need to merge two accounts — one personal and one business.,Account,High
+TKT-1477,The mobile app freezes on the home screen after the latest update.,Technical Issue,Low
+TKT-1609,I need to set up SSO (Single Sign-On) for my organization account.,Account,Low
+TKT-1268,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1280,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-2082,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1561,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-1776,Please provide all the data stored about me under GDPR request.,Account,Low
+TKT-1108,My invoice shows an incorrect amount. I should have been billed 99 but was charged 58.,Billing,Medium
+TKT-1170,Can you explain the unexpected charge of $19 on my account?,Billing,Medium
+TKT-1012,My invoice shows an incorrect amount. I should have been billed 199 but was charged 18.,Billing,Medium
+TKT-1708,I want to delete my account and all associated data permanently.,Account,High
+TKT-1231,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1622,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-2159,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-1176,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1833,How do I add a team member to my account?,Account,High
+TKT-1148,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Medium
+TKT-1829,Please help me transfer my account to a different owner.,Account,Low
+TKT-1871,How do I add a team member to my account?,Account,Low
+TKT-1632,I need to change the email address associated with my account.,Account,High
+TKT-1668,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1569,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-2199,How many team members can I add on the Business plan?,General Query,High
+TKT-1985,What is your data retention policy?,General Query,Medium
+TKT-1878,My account was hacked — please help me secure it immediately.,Account,High
+TKT-2147,Is there an offline mode available?,General Query,Low
+TKT-1103,The billing address on my account is wrong and causing payment failures.,Billing,Low
+TKT-1508,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1522,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1838,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-1075,I'm being charged for a service I never signed up for. Please investigate.,Billing,High
+TKT-1726,I need to change my username. Is that possible?,Account,Medium
+TKT-1593,I can't log into my account. The password reset email never arrives.,Technical Issue,Low
+TKT-1393,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Medium
+TKT-1180,Why was I charged a late fee? I paid on time.,Billing,Low
+TKT-1917,What is your data retention policy?,General Query,Low
+TKT-1659,I need to merge two accounts — one personal and one business.,Account,High
+TKT-1743,I need to change my username. Is that possible?,Account,Medium
+TKT-1336,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-2065,Can I integrate your service with Zapier?,General Query,Low
+TKT-1177,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1644,Please help me transfer my account to a different owner.,Account,High
+TKT-1933,What programming languages does your API support?,General Query,Low
+TKT-2148,What are the differences between the Basic and Pro plans?,General Query,Medium
+TKT-1188,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-1217,My invoice shows an incorrect amount. I should have been billed 49 but was charged 58.,Billing,Medium
+TKT-1212,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-1344,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Medium
+TKT-1753,I need to merge two accounts — one personal and one business.,Account,Low
+TKT-1046,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-1430,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1764,I need to set up SSO (Single Sign-On) for my organization account.,Account,Low
+TKT-1973,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-1221,I'm being charged for a service I never signed up for. Please investigate.,Billing,High
+TKT-1137,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-1037,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1742,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1127,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1827,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-2070,Do you have a mobile app for Android?,General Query,Low
+TKT-1863,I want to upgrade my plan from Basic to Professional.,Account,High
+TKT-1288,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1101,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-1417,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1896,Can I downgrade my subscription without losing my data?,Account,High
+TKT-2179,Do you have a mobile app for Android?,General Query,High
+TKT-1491,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Medium
+TKT-1954,What are your customer support hours?,General Query,Low
+TKT-1287,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1541,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,Medium
+TKT-1070,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Low
+TKT-1744,Can you reset my two-factor authentication? I lost my phone.,Account,Medium
+TKT-2095,How many team members can I add on the Business plan?,General Query,Low
+TKT-1440,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1624,I need to add multiple payment methods to my account.,Account,High
+TKT-1466,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-2063,How many team members can I add on the Business plan?,General Query,Low
+TKT-1413,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-2018,What are your customer support hours?,General Query,Low
+TKT-1905,What are the differences between the Basic and Pro plans?,General Query,Medium
+TKT-1598,Video uploads are stuck at 0% and never complete.,Technical Issue,Low
+TKT-1281,Can you explain the unexpected charge of $199 on my account?,Billing,High
+TKT-1437,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1382,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-1503,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1244,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-1043,I cancelled my plan but still got billed. This is unacceptable.,Billing,High
+TKT-1173,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1068,Can you explain the unexpected charge of $9 on my account?,Billing,Medium
+TKT-1076,The billing address on my account is wrong and causing payment failures.,Billing,High
+TKT-1434,Video uploads are stuck at 0% and never complete.,Technical Issue,High
+TKT-1403,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1989,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-2103,Do you have a mobile app for Android?,General Query,Low
+TKT-1439,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1047,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,High
+TKT-1259,I cancelled my plan but still got billed. This is unacceptable.,Billing,Low
+TKT-1295,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Low
+TKT-2064,Can I integrate your service with Zapier?,General Query,Medium
+TKT-1386,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-1229,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-1202,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-1478,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Medium
+TKT-1345,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Medium
+TKT-1026,Can you explain the unexpected charge of $99 on my account?,Billing,Medium
+TKT-1079,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-2113,What are your customer support hours?,General Query,Low
+TKT-2091,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1942,Can I integrate your service with Zapier?,General Query,Low
+TKT-1824,I need to add multiple payment methods to my account.,Account,Low
+TKT-1077,I cancelled my plan but still got billed. This is unacceptable.,Billing,High
+TKT-1618,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1277,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Medium
+TKT-1164,I cancelled my plan but still got billed. This is unacceptable.,Billing,High
+TKT-2012,Does your platform support dark mode?,General Query,Low
+TKT-1920,What is your data retention policy?,General Query,Medium
+TKT-1157,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1028,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1759,I need to add multiple payment methods to my account.,Account,Low
+TKT-1324,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-2073,What is your data retention policy?,General Query,Medium
+TKT-1672,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1006,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1309,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1435,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-2036,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-2200,Does your platform support dark mode?,General Query,Low
+TKT-1117,Why was I charged a late fee? I paid on time.,Billing,Low
+TKT-2152,How many team members can I add on the Business plan?,General Query,Low
+TKT-1876,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-1681,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1706,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-2013,Can I integrate your service with Zapier?,General Query,Low
+TKT-1765,I need to set up SSO (Single Sign-On) for my organization account.,Account,Medium
+TKT-1419,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1451,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-2108,How long does it take to process a refund?,General Query,High
+TKT-2072,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1723,I need to merge two accounts — one personal and one business.,Account,High
+TKT-1029,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1820,How do I add a team member to my account?,Account,High
+TKT-1670,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1196,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-2075,What are the differences between the Basic and Pro plans?,General Query,Medium
+TKT-1414,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,High
+TKT-1862,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1630,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1505,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1627,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1305,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1049,I'm being charged for a service I never signed up for. Please investigate.,Billing,High
+TKT-1635,Please help me transfer my account to a different owner.,Account,High
+TKT-1616,Can I downgrade my subscription without losing my data?,Account,Low
+TKT-1296,I need to update my credit card details to avoid service interruption.,Billing,Low
+TKT-2020,Is there an offline mode available?,General Query,Low
+TKT-1354,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1640,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1915,Do you have a mobile app for Android?,General Query,Low
+TKT-1250,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,High
+TKT-1089,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1248,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-1699,Please help me transfer my account to a different owner.,Account,High
+TKT-1167,The billing address on my account is wrong and causing payment failures.,Billing,Low
+TKT-1371,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1040,Why was I charged a late fee? I paid on time.,Billing,High
+TKT-1687,Please provide all the data stored about me under GDPR request.,Account,Medium
+TKT-1112,I need a copy of my last 3 invoices for accounting purposes.,Billing,Medium
+TKT-1559,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1531,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-2057,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1293,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Medium
+TKT-1048,I need a copy of my last 3 invoices for accounting purposes.,Billing,Medium
+TKT-1154,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Medium
+TKT-2122,Does your platform support dark mode?,General Query,Medium
+TKT-1132,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,High
+TKT-1120,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1128,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1967,What programming languages does your API support?,General Query,Low
+TKT-1888,Can I downgrade my subscription without losing my data?,Account,Low
+TKT-1594,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Medium
+TKT-1272,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1142,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1903,Is there an offline mode available?,General Query,Low
+TKT-1899,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1734,I need to change the email address associated with my account.,Account,High
+TKT-1039,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Low
+TKT-1844,I need to add multiple payment methods to my account.,Account,Medium
+TKT-1809,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-1808,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1780,How do I add a team member to my account?,Account,Low
+TKT-1677,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1904,How many team members can I add on the Business plan?,General Query,High
+TKT-1228,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1308,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1007,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1310,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1887,I need to merge two accounts — one personal and one business.,Account,Low
+TKT-1017,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1806,I need to add multiple payment methods to my account.,Account,Low
+TKT-1931,How do I contact a human support agent?,General Query,Low
+TKT-1685,I need to change the email address associated with my account.,Account,High
+TKT-1925,How long does it take to process a refund?,General Query,Low
+TKT-1459,The mobile app freezes on the home screen after the latest update.,Technical Issue,High
+TKT-1791,I need to change my username. Is that possible?,Account,Low
+TKT-2060,What is your data retention policy?,General Query,Low
+TKT-1261,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Low
+TKT-1385,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1220,My invoice shows an incorrect amount. I should have been billed 9 but was charged 38.,Billing,Medium
+TKT-2089,How many team members can I add on the Business plan?,General Query,High
+TKT-1707,How do I add a team member to my account?,Account,Medium
+TKT-1839,Please help me transfer my account to a different owner.,Account,Low
+TKT-1801,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1691,I need to change my username. Is that possible?,Account,High
+TKT-1846,Can I downgrade my subscription without losing my data?,Account,Medium
+TKT-1323,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1361,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-2026,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1872,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1688,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1983,How do I contact a human support agent?,General Query,Medium
+TKT-1517,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1412,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Medium
+TKT-2195,Can I integrate your service with Zapier?,General Query,Low
+TKT-1936,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1921,What are your customer support hours?,General Query,Low
+TKT-1438,Notifications are not being sent to my email even though they're enabled.,Technical Issue,Low
+TKT-2123,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1664,Please help me transfer my account to a different owner.,Account,High
+TKT-1109,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-2193,Is there an offline mode available?,General Query,High
+TKT-1184,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1689,I want to delete my account and all associated data permanently.,Account,High
+TKT-1597,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-2080,Is there an offline mode available?,General Query,Low
+TKT-1623,How do I add a team member to my account?,Account,High
+TKT-1739,Please help me transfer my account to a different owner.,Account,Low
+TKT-1803,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1854,I need to set up SSO (Single Sign-On) for my organization account.,Account,Low
+TKT-1104,Why was I charged a late fee? I paid on time.,Billing,High
+TKT-1100,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-2078,What programming languages does your API support?,General Query,Low
+TKT-1222,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-1080,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Low
+TKT-1312,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1592,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1042,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1542,The mobile app freezes on the home screen after the latest update.,Technical Issue,Low
+TKT-1752,I need to add multiple payment methods to my account.,Account,Medium
+TKT-1060,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1378,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1426,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1916,Can I schedule automated reports to be sent weekly?,General Query,High
+TKT-2191,How do I export my data in CSV format?,General Query,Low
+TKT-1063,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1648,My account has been suspended without any explanation. Please review.,Account,Medium
+TKT-2180,How do I export my data in CSV format?,General Query,High
+TKT-1787,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-2120,Is there an offline mode available?,General Query,Low
+TKT-2114,How do I export my data in CSV format?,General Query,Low
+TKT-1073,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Medium
+TKT-1227,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-1636,I need to change my username. Is that possible?,Account,High
+TKT-1782,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-2100,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-2076,How many team members can I add on the Business plan?,General Query,Low
+TKT-1873,I need to merge two accounts — one personal and one business.,Account,Medium
+TKT-1398,The webhook I configured is not receiving any events.,Technical Issue,Medium
+TKT-1585,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-1607,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1102,Why was I charged a late fee? I paid on time.,Billing,High
+TKT-1945,Is there a free trial available for the Enterprise plan?,General Query,Medium
+TKT-1498,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Low
+TKT-1676,I want to upgrade my plan from Basic to Professional.,Account,Medium
+TKT-2081,Can I integrate your service with Zapier?,General Query,Low
+TKT-1757,How do I add a team member to my account?,Account,Low
+TKT-1183,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1133,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-1045,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1069,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-1855,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1099,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Low
+TKT-1795,Can I downgrade my subscription without losing my data?,Account,Medium
+TKT-1330,Video uploads are stuck at 0% and never complete.,Technical Issue,Low
+TKT-1420,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-2134,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1290,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-2087,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1565,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1510,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1948,How long does it take to process a refund?,General Query,Low
+TKT-1716,How do I add a team member to my account?,Account,Medium
+TKT-1397,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-2010,Can I use your service in multiple countries simultaneously?,General Query,Medium
+TKT-1065,I cancelled my plan but still got billed. This is unacceptable.,Billing,Low
+TKT-1840,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1245,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1373,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Low
+TKT-1923,How do I contact a human support agent?,General Query,Low
+TKT-1190,Can you explain the unexpected charge of $99 on my account?,Billing,Medium
+TKT-1389,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1519,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-1856,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1465,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1376,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1555,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-1817,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1303,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1461,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1692,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-2125,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-1799,Can I downgrade my subscription without losing my data?,Account,High
+TKT-1165,Can you explain the unexpected charge of $299 on my account?,Billing,High
+TKT-1568,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-1614,I need to change my username. Is that possible?,Account,High
+TKT-1282,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1480,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1332,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-1357,Data sync between my devices stopped working 3 days ago.,Technical Issue,Medium
+TKT-1749,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1192,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-1581,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-1195,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,High
+TKT-1502,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,Medium
+TKT-1556,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,Low
+TKT-1302,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-2088,Is there an offline mode available?,General Query,Medium
+TKT-2166,Do you have a mobile app for Android?,General Query,Low
+TKT-1497,The webhook I configured is not receiving any events.,Technical Issue,Medium
+TKT-1041,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Medium
+TKT-1772,Can you reset my two-factor authentication? I lost my phone.,Account,Medium
+TKT-1138,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-1367,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,Medium
+TKT-1387,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1022,I need to update my credit card details to avoid service interruption.,Billing,Medium
+TKT-2175,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1450,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Medium
+TKT-1977,What is your data retention policy?,General Query,High
+TKT-1679,Can I downgrade my subscription without losing my data?,Account,High
+TKT-1572,Notifications are not being sent to my email even though they're enabled.,Technical Issue,Medium
+TKT-2049,What are your customer support hours?,General Query,Low
+TKT-1770,Please help me transfer my account to a different owner.,Account,High
+TKT-2001,How do I contact a human support agent?,General Query,High
+TKT-1775,I need to set up SSO (Single Sign-On) for my organization account.,Account,Medium
+TKT-1110,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1550,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1158,I need a copy of my last 3 invoices for accounting purposes.,Billing,Medium
+TKT-1963,Is there an offline mode available?,General Query,Medium
+TKT-1365,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1731,I need to add multiple payment methods to my account.,Account,Medium
+TKT-1062,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-1814,I want to delete my account and all associated data permanently.,Account,Low
+TKT-1347,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,High
+TKT-1634,I need to change the email address associated with my account.,Account,High
+TKT-1094,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-2121,How do I contact a human support agent?,General Query,Medium
+TKT-1162,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-2027,What is your data retention policy?,General Query,Low
+TKT-1865,I need to set up SSO (Single Sign-On) for my organization account.,Account,Low
+TKT-1760,I need to change the email address associated with my account.,Account,Low
+TKT-1159,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1611,Please help me transfer my account to a different owner.,Account,Medium
+TKT-1487,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-1596,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1722,I need to set up SSO (Single Sign-On) for my organization account.,Account,High
+TKT-1841,How do I add a team member to my account?,Account,Medium
+TKT-1249,I need to update my credit card details to avoid service interruption.,Billing,Low
+TKT-1406,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-2035,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1599,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-1283,The billing address on my account is wrong and causing payment failures.,Billing,Low
+TKT-1950,Do you offer any student or non-profit discounts?,General Query,High
+TKT-1879,I want to delete my account and all associated data permanently.,Account,High
+TKT-2004,What are the differences between the Basic and Pro plans?,General Query,Medium
+TKT-1445,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1649,I need to set up SSO (Single Sign-On) for my organization account.,Account,High
+TKT-1242,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-1116,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1224,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-1683,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1054,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1370,The webhook I configured is not receiving any events.,Technical Issue,Medium
+TKT-1735,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1306,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-1654,Please provide all the data stored about me under GDPR request.,Account,Medium
+TKT-1493,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1260,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Low
+TKT-1126,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-2079,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-2107,Does your platform support dark mode?,General Query,Low
+TKT-1044,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Low
+TKT-1645,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1163,Can you explain the unexpected charge of $9 on my account?,Billing,High
+TKT-1331,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1941,Does your platform support dark mode?,General Query,Medium
+TKT-1698,How do I add a team member to my account?,Account,Medium
+TKT-2187,How long does it take to process a refund?,General Query,Medium
+TKT-1930,Do you have a mobile app for Android?,General Query,Low
+TKT-1214,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,High
+TKT-1682,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-1953,Can I use your service in multiple countries simultaneously?,General Query,Medium
+TKT-1097,Can you explain the unexpected charge of $49 on my account?,Billing,High
+TKT-1472,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Medium
+TKT-2015,How do I export my data in CSV format?,General Query,Low
+TKT-1035,The billing address on my account is wrong and causing payment failures.,Billing,Medium
+TKT-2042,How long does it take to process a refund?,General Query,High
+TKT-1908,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1395,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,Medium
+TKT-1255,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1732,My account was hacked — please help me secure it immediately.,Account,High
+TKT-2021,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1013,Why was I charged a late fee? I paid on time.,Billing,High
+TKT-1995,Can I integrate your service with Zapier?,General Query,Medium
+TKT-1257,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1197,I need to update my credit card details to avoid service interruption.,Billing,Medium
+TKT-1186,Can you explain the unexpected charge of $19 on my account?,Billing,Medium
+TKT-1482,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Medium
+TKT-1557,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1975,What is your data retention policy?,General Query,High
+TKT-2171,Do you have a mobile app for Android?,General Query,High
+TKT-1273,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1058,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1150,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,High
+TKT-1083,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-1339,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1033,My annual subscription auto-renewed without notice. I want a refund.,Billing,High
+TKT-1714,How do I add a team member to my account?,Account,Medium
+TKT-1992,Is there an offline mode available?,General Query,Low
+TKT-1381,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-1511,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Medium
+TKT-2119,How long does it take to process a refund?,General Query,Medium
+TKT-1431,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1351,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-1223,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1506,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1016,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1155,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Medium
+TKT-1093,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,High
+TKT-2157,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1847,I need to change the email address associated with my account.,Account,Low
+TKT-1745,Please provide all the data stored about me under GDPR request.,Account,Low
+TKT-1449,The search functionality returns no results even for exact matches.,Technical Issue,Medium
+TKT-1823,How do I add a team member to my account?,Account,Low
+TKT-1946,Do you have a mobile app for Android?,General Query,Low
+TKT-1802,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1289,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1105,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-2142,How many team members can I add on the Business plan?,General Query,Medium
+TKT-1023,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1848,I want to delete my account and all associated data permanently.,Account,Low
+TKT-1051,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Medium
+TKT-2139,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-2048,What programming languages does your API support?,General Query,Low
+TKT-1329,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1958,Do you offer any student or non-profit discounts?,General Query,Medium
+TKT-2150,What is your data retention policy?,General Query,Medium
+TKT-1638,How do I add a team member to my account?,Account,High
+TKT-2161,What is your data retention policy?,General Query,Low
+TKT-2092,What programming languages does your API support?,General Query,Medium
+TKT-2188,How many team members can I add on the Business plan?,General Query,Low
+TKT-1919,Does your platform support dark mode?,General Query,Low
+TKT-1467,The mobile app freezes on the home screen after the latest update.,Technical Issue,High
+TKT-1653,Can you reset my two-factor authentication? I lost my phone.,Account,Medium
+TKT-1114,Can you explain the unexpected charge of $99 on my account?,Billing,Medium
+TKT-1297,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1852,I want to upgrade my plan from Basic to Professional.,Account,Medium
+TKT-1187,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-1071,My invoice shows an incorrect amount. I should have been billed 29 but was charged 18.,Billing,Medium
+TKT-1193,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1861,I need to set up SSO (Single Sign-On) for my organization account.,Account,Medium
+TKT-2044,What are your customer support hours?,General Query,Low
+TKT-1545,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-2110,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-2011,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-2106,Does your platform support dark mode?,General Query,Low
+TKT-2111,Is there an offline mode available?,General Query,Low
+TKT-1702,How do I add a team member to my account?,Account,High
+TKT-1711,I need to merge two accounts — one personal and one business.,Account,High
+TKT-1990,Do you have a mobile app for Android?,General Query,Low
+TKT-1783,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1530,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,High
+TKT-2117,Is there an offline mode available?,General Query,Low
+TKT-1641,I want to upgrade my plan from Basic to Professional.,Account,Medium
+TKT-1433,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1938,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-1270,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1226,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1388,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1914,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-1662,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-1999,What programming languages does your API support?,General Query,Low
+TKT-1733,Please provide all the data stored about me under GDPR request.,Account,Low
+TKT-1168,My invoice shows an incorrect amount. I should have been billed 9 but was charged 58.,Billing,Medium
+TKT-1256,The billing address on my account is wrong and causing payment failures.,Billing,Low
+TKT-1962,Can I integrate your service with Zapier?,General Query,Low
+TKT-2133,Can I integrate your service with Zapier?,General Query,Medium
+TKT-1575,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-2069,Is there an offline mode available?,General Query,Low
+TKT-1194,The billing address on my account is wrong and causing payment failures.,Billing,High
+TKT-1383,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,Medium
+TKT-2019,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1008,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-2038,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1237,I need a copy of my last 3 invoices for accounting purposes.,Billing,Medium
+TKT-1897,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-1300,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-2141,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1441,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1785,Please provide all the data stored about me under GDPR request.,Account,Medium
+TKT-2183,Does your platform support dark mode?,General Query,Medium
+TKT-2050,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1489,The search functionality returns no results even for exact matches.,Technical Issue,Medium
+TKT-1774,Can I downgrade my subscription without losing my data?,Account,High
+TKT-1504,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-2045,How do I export my data in CSV format?,General Query,Low
+TKT-1009,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1548,The mobile app freezes on the home screen after the latest update.,Technical Issue,High
+TKT-2127,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-1993,Do you offer any student or non-profit discounts?,General Query,High
+TKT-1353,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1140,Can you explain the unexpected charge of $99 on my account?,Billing,Medium
+TKT-1777,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1835,I need to change the email address associated with my account.,Account,Low
+TKT-1536,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Medium
+TKT-1001,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1011,I need to update my credit card details to avoid service interruption.,Billing,Medium
+TKT-1311,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Low
+TKT-1918,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1267,My invoice shows an incorrect amount. I should have been billed 49 but was charged 298.,Billing,Medium
+TKT-1423,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Medium
+TKT-2105,Is there a free trial available for the Enterprise plan?,General Query,Medium
+TKT-1316,Video uploads are stuck at 0% and never complete.,Technical Issue,High
+TKT-1453,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1092,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1825,I need to add multiple payment methods to my account.,Account,High
+TKT-1233,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1895,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1494,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,Medium
+TKT-1356,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,High
+TKT-1318,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,Medium
+TKT-1547,The mobile app freezes on the home screen after the latest update.,Technical Issue,Medium
+TKT-1655,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1986,What is your data retention policy?,General Query,High
+TKT-2198,How many team members can I add on the Business plan?,General Query,High
+TKT-1446,The mobile app freezes on the home screen after the latest update.,Technical Issue,High
+TKT-1578,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Low
+TKT-1652,Can I downgrade my subscription without losing my data?,Account,Medium
+TKT-1767,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1981,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1468,Notifications are not being sent to my email even though they're enabled.,Technical Issue,Medium
+TKT-1612,Can I downgrade my subscription without losing my data?,Account,Low
+TKT-1606,Please help me transfer my account to a different owner.,Account,High
+TKT-1182,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-2056,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-1715,I want to upgrade my plan from Basic to Professional.,Account,Medium
+TKT-2155,Is there a free trial available for the Enterprise plan?,General Query,Medium
+TKT-1959,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-2032,Do you have a mobile app for Android?,General Query,High
+TKT-1279,I'm being charged for a service I never signed up for. Please investigate.,Billing,Low
+TKT-1554,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-1892,Can I downgrade my subscription without losing my data?,Account,High
+TKT-1479,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-1488,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1885,Please provide all the data stored about me under GDPR request.,Account,Medium
+TKT-1334,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Medium
+TKT-1882,I want to delete my account and all associated data permanently.,Account,High
+TKT-2137,How do I export my data in CSV format?,General Query,Medium
+TKT-1680,I want to upgrade my plan from Basic to Professional.,Account,Medium
+TKT-1036,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,High
+TKT-1030,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1175,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-2066,Do you offer any student or non-profit discounts?,General Query,Low
+TKT-2177,Can I use your service in multiple countries simultaneously?,General Query,Medium
+TKT-1135,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,Medium
+TKT-1130,My invoice shows an incorrect amount. I should have been billed 299 but was charged 98.,Billing,Low
+TKT-1642,Can I downgrade my subscription without losing my data?,Account,Medium
+TKT-1454,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Low
+TKT-1291,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Medium
+TKT-1756,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1254,Why was I charged a late fee? I paid on time.,Billing,High
+TKT-1235,The promotional discount of 20% was not applied to my bill.,Billing,Low
+TKT-1317,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Medium
+TKT-1400,The mobile app freezes on the home screen after the latest update.,Technical Issue,Low
+TKT-2167,What is your data retention policy?,General Query,Low
+TKT-1671,I need to merge two accounts — one personal and one business.,Account,High
+TKT-2112,Can I integrate your service with Zapier?,General Query,Low
+TKT-1160,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-1633,Can I downgrade my subscription without losing my data?,Account,Low
+TKT-2059,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1107,Can you explain the unexpected charge of $199 on my account?,Billing,High
+TKT-1086,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-2165,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-1537,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,High
+TKT-1935,How do I contact a human support agent?,General Query,Low
+TKT-1790,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1027,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-1056,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-1562,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-1485,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-1900,I need to merge two accounts — one personal and one business.,Account,High
+TKT-1066,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-2039,Can I schedule automated reports to be sent weekly?,General Query,High
+TKT-1106,I need to update my credit card details to avoid service interruption.,Billing,High
+TKT-1407,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1171,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1216,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1974,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-1768,I need to merge two accounts — one personal and one business.,Account,Medium
+TKT-1718,Please help me transfer my account to a different owner.,Account,High
+TKT-1762,I want to delete my account and all associated data permanently.,Account,High
+TKT-1258,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-1678,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1241,I'm being charged for a service I never signed up for. Please investigate.,Billing,High
+TKT-1746,I need to add multiple payment methods to my account.,Account,Low
+TKT-1129,Can you explain the unexpected charge of $299 on my account?,Billing,Medium
+TKT-1024,Can you explain the unexpected charge of $149 on my account?,Billing,Medium
+TKT-1875,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1189,My invoice shows an incorrect amount. I should have been billed 99 but was charged 38.,Billing,Medium
+TKT-2017,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-2124,Can I integrate your service with Zapier?,General Query,High
+TKT-1462,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1534,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1602,I need to merge two accounts — one personal and one business.,Account,Low
+TKT-1766,I need to merge two accounts — one personal and one business.,Account,Medium
+TKT-1372,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1884,My account was hacked — please help me secure it immediately.,Account,Medium
+TKT-2007,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1456,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Medium
+TKT-1909,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1278,I cancelled my plan but still got billed. This is unacceptable.,Billing,Low
+TKT-1405,The mobile app freezes on the home screen after the latest update.,Technical Issue,High
+TKT-1661,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1620,Can you reset my two-factor authentication? I lost my phone.,Account,Medium
+TKT-1274,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-1728,My account was hacked — please help me secure it immediately.,Account,High
+TKT-2051,Can I use your service in multiple countries simultaneously?,General Query,Medium
+TKT-1669,I need to set up SSO (Single Sign-On) for my organization account.,Account,Medium
+TKT-1325,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-1322,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1234,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1352,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1166,I need a copy of my last 3 invoices for accounting purposes.,Billing,Medium
+TKT-1082,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1074,I'm being charged for a service I never signed up for. Please investigate.,Billing,Medium
+TKT-1929,What is your data retention policy?,General Query,Medium
+TKT-1870,I need to set up SSO (Single Sign-On) for my organization account.,Account,Low
+TKT-1415,Data sync between my devices stopped working 3 days ago.,Technical Issue,Medium
+TKT-1586,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-1628,I need to change the email address associated with my account.,Account,Low
+TKT-2164,How do I export my data in CSV format?,General Query,Medium
+TKT-2067,Can I integrate your service with Zapier?,General Query,Medium
+TKT-1346,Data sync between my devices stopped working 3 days ago.,Technical Issue,Low
+TKT-1951,What are the differences between the Basic and Pro plans?,General Query,Medium
+TKT-2185,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-1656,I need to merge two accounts — one personal and one business.,Account,High
+TKT-1172,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1890,I need to change my username. Is that possible?,Account,Medium
+TKT-2176,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-2096,How long does it take to process a refund?,General Query,Medium
+TKT-2043,What are your customer support hours?,General Query,Low
+TKT-1475,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,High
+TKT-1294,My payment method was declined but the money was still deducted from my account.,Billing,Low
+TKT-1629,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1391,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1081,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-1911,What programming languages does your API support?,General Query,Low
+TKT-1458,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,High
+TKT-1755,How do I add a team member to my account?,Account,Low
+TKT-1794,I need to change the email address associated with my account.,Account,High
+TKT-1500,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1523,Data sync between my devices stopped working 3 days ago.,Technical Issue,Medium
+TKT-1690,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1333,Video uploads are stuck at 0% and never complete.,Technical Issue,High
+TKT-1364,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1292,I cancelled my plan but still got billed. This is unacceptable.,Billing,Medium
+TKT-1800,I need to set up SSO (Single Sign-On) for my organization account.,Account,Medium
+TKT-2003,What are the differences between the Basic and Pro plans?,General Query,Medium
+TKT-1179,The billing address on my account is wrong and causing payment failures.,Billing,Low
+TKT-2074,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1665,How do I add a team member to my account?,Account,High
+TKT-1666,Can you reset my two-factor authentication? I lost my phone.,Account,Medium
+TKT-1590,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-1591,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1204,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-1621,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1987,What are your customer support hours?,General Query,Low
+TKT-2162,How do I contact a human support agent?,General Query,Medium
+TKT-1889,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1360,Notifications are not being sent to my email even though they're enabled.,Technical Issue,High
+TKT-1125,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,High
+TKT-1422,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,High
+TKT-1021,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-1705,I need to set up SSO (Single Sign-On) for my organization account.,Account,High
+TKT-2170,How do I export my data in CSV format?,General Query,Low
+TKT-1738,Please provide all the data stored about me under GDPR request.,Account,Low
+TKT-1740,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1533,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1686,I need to add multiple payment methods to my account.,Account,High
+TKT-1922,Does your platform support dark mode?,General Query,Low
+TKT-1198,My payment method was declined but the money was still deducted from my account.,Billing,High
+TKT-2138,What are the differences between the Basic and Pro plans?,General Query,Low
+TKT-1521,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,Low
+TKT-1442,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,Medium
+TKT-1123,I need to update my credit card details to avoid service interruption.,Billing,Medium
+TKT-1335,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-1203,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1816,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1098,I need to update my credit card details to avoid service interruption.,Billing,Medium
+TKT-1514,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-1615,I need to change my username. Is that possible?,Account,High
+TKT-1997,Can I integrate your service with Zapier?,General Query,Low
+TKT-2086,How do I contact a human support agent?,General Query,Low
+TKT-1276,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-2024,What is your data retention policy?,General Query,Low
+TKT-1864,I want to upgrade my plan from Basic to Professional.,Account,High
+TKT-1362,The mobile app freezes on the home screen after the latest update.,Technical Issue,High
+TKT-2192,Do you have a mobile app for Android?,General Query,Medium
+TKT-1969,How many team members can I add on the Business plan?,General Query,Low
+TKT-1307,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1299,I was charged twice for my subscription this month. Please refund the duplicate charge.,Billing,High
+TKT-1402,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Medium
+TKT-1781,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1886,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1483,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1553,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,Medium
+TKT-1205,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1469,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-1269,My invoice shows an incorrect amount. I should have been billed 19 but was charged 98.,Billing,High
+TKT-1369,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1924,Do you have a mobile app for Android?,General Query,High
+TKT-1573,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1821,I need to change my username. Is that possible?,Account,Medium
+TKT-1748,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1763,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1859,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-2083,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1869,I need to change the email address associated with my account.,Account,High
+TKT-2129,What programming languages does your API support?,General Query,High
+TKT-1377,The search functionality returns no results even for exact matches.,Technical Issue,High
+TKT-1750,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1703,I need to change the email address associated with my account.,Account,Low
+TKT-1966,Can I schedule automated reports to be sent weekly?,General Query,Low
+TKT-2132,What programming languages does your API support?,General Query,Low
+TKT-1486,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-1539,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1384,I can't log into my account. The password reset email never arrives.,Technical Issue,Medium
+TKT-1532,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,Medium
+TKT-1741,I want to upgrade my plan from Basic to Professional.,Account,High
+TKT-1667,Can you reset my two-factor authentication? I lost my phone.,Account,High
+TKT-1207,I'm being charged for a service I never signed up for. Please investigate.,Billing,Low
+TKT-1778,My account was hacked — please help me secure it immediately.,Account,High
+TKT-1432,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-1025,The promotional discount of 20% was not applied to my bill.,Billing,High
+TKT-1018,My annual subscription auto-renewed without notice. I want a refund.,Billing,Low
+TKT-2151,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1943,Can I use your service in multiple countries simultaneously?,General Query,Medium
+TKT-2062,What programming languages does your API support?,General Query,Low
+TKT-1247,The promotional discount of 20% was not applied to my bill.,Billing,Medium
+TKT-1937,Do you have a mobile app for Android?,General Query,Low
+TKT-1358,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,High
+TKT-1807,I need to merge two accounts — one personal and one business.,Account,Medium
+TKT-2190,What programming languages does your API support?,General Query,Medium
+TKT-2030,Is there an offline mode available?,General Query,Low
+TKT-1067,The billing address on my account is wrong and causing payment failures.,Billing,High
+TKT-1980,Can I integrate your service with Zapier?,General Query,Low
+TKT-1867,Can you reset my two-factor authentication? I lost my phone.,Account,Low
+TKT-2077,Can I integrate your service with Zapier?,General Query,Medium
+TKT-1111,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1263,My payment method was declined but the money was still deducted from my account.,Billing,Medium
+TKT-1455,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1815,Can I downgrade my subscription without losing my data?,Account,High
+TKT-1574,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-2047,Can I integrate your service with Zapier?,General Query,Low
+TKT-2131,Do you have a mobile app for Android?,General Query,Medium
+TKT-2006,What are your customer support hours?,General Query,Low
+TKT-1563,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Low
+TKT-2115,How do I contact a human support agent?,General Query,Medium
+TKT-1646,Please help me transfer my account to a different owner.,Account,Medium
+TKT-1761,How do I add a team member to my account?,Account,Low
+TKT-2158,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1087,I need a copy of my last 3 invoices for accounting purposes.,Billing,Medium
+TKT-2109,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1014,My invoice shows an incorrect amount. I should have been billed 9 but was charged 298.,Billing,High
+TKT-2009,Does your platform support dark mode?,General Query,Low
+TKT-1161,I need a copy of my last 3 invoices for accounting purposes.,Billing,High
+TKT-1246,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Medium
+TKT-2184,Does your platform support dark mode?,General Query,Low
+TKT-1320,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-1730,I need to add multiple payment methods to my account.,Account,Medium
+TKT-1512,The webhook I configured is not receiving any events.,Technical Issue,Low
+TKT-1416,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1470,The search functionality returns no results even for exact matches.,Technical Issue,Medium
+TKT-1424,I'm getting a 'SSL certificate error' when connecting to your service.,Technical Issue,High
+TKT-1544,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-1496,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1481,Video uploads are stuck at 0% and never complete.,Technical Issue,Medium
+TKT-1409,The search functionality returns no results even for exact matches.,Technical Issue,Medium
+TKT-2022,What is your data retention policy?,General Query,Low
+TKT-1390,Performance is extremely slow — pages take over 30 seconds to load.,Technical Issue,Medium
+TKT-1375,Notifications are not being sent to my email even though they're enabled.,Technical Issue,High
+TKT-1552,Two-factor authentication is not working. The code is always invalid.,Technical Issue,High
+TKT-1448,Data sync between my devices stopped working 3 days ago.,Technical Issue,High
+TKT-1725,How do I add a team member to my account?,Account,Low
+TKT-1643,I want to upgrade my plan from Basic to Professional.,Account,Low
+TKT-1976,How do I contact a human support agent?,General Query,Low
+TKT-1366,The report generation feature throws an error: 'NullPointerException'.,Technical Issue,High
+TKT-2136,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1156,Why was I charged a late fee? I paid on time.,Billing,High
+TKT-1701,I need to change my username. Is that possible?,Account,Medium
+TKT-1818,I need to set up SSO (Single Sign-On) for my organization account.,Account,High
+TKT-1191,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Low
+TKT-1589,The application crashes every time I try to upload a file larger than 10MB.,Technical Issue,High
+TKT-1509,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1540,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-1020,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-2098,Is there an offline mode available?,General Query,High
+TKT-2058,How do I contact a human support agent?,General Query,Low
+TKT-1724,How do I add a team member to my account?,Account,Low
+TKT-1845,I need to change the email address associated with my account.,Account,High
+TKT-1647,I need to change the email address associated with my account.,Account,High
+TKT-1471,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Low
+TKT-1452,I cannot delete my project. The delete button does nothing when I click it.,Technical Issue,High
+TKT-1784,I need to change my username. Is that possible?,Account,High
+TKT-1139,I cancelled my plan but still got billed. This is unacceptable.,Billing,High
+TKT-1529,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,Low
+TKT-1239,My coupon code didn't work at checkout. I should have gotten 15% off.,Billing,Low
+TKT-1988,What is your data retention policy?,General Query,Low
+TKT-1057,My annual subscription auto-renewed without notice. I want a refund.,Billing,Medium
+TKT-1944,What are your customer support hours?,General Query,Low
+TKT-1940,What programming languages does your API support?,General Query,Low
+TKT-1696,My account has been suspended without any explanation. Please review.,Account,High
+TKT-1499,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1991,How long does it take to process a refund?,General Query,Low
+TKT-2154,How do I export my data in CSV format?,General Query,Medium
+TKT-1773,How do I add a team member to my account?,Account,Medium
+TKT-1907,How long does it take to process a refund?,General Query,High
+TKT-1513,Two-factor authentication is not working. The code is always invalid.,Technical Issue,Medium
+TKT-2102,Do you offer any student or non-profit discounts?,General Query,Medium
+TKT-1528,The integration with Slack stopped working after I reinstalled the app.,Technical Issue,Low
+TKT-2052,Can I integrate your service with Zapier?,General Query,Medium
+TKT-1240,I upgraded my plan mid-cycle — why was I charged the full amount?,Billing,Low
+TKT-1697,How do I add a team member to my account?,Account,Low
+TKT-1603,I need to change my username. Is that possible?,Account,Medium
+TKT-2031,How do I contact a human support agent?,General Query,Medium
+TKT-1149,Why was I charged a late fee? I paid on time.,Billing,Medium
+TKT-2145,Can I schedule automated reports to be sent weekly?,General Query,Medium
+TKT-1219,Can you explain the unexpected charge of $29 on my account?,Billing,Medium
+TKT-2037,How long does it take to process a refund?,General Query,Low
+TKT-1834,I want to delete my account and all associated data permanently.,Account,Medium
+TKT-1359,I can't log into my account. The password reset email never arrives.,Technical Issue,High
+TKT-1535,The dashboard is not loading properly — it's stuck on a blank screen.,Technical Issue,Medium
+TKT-1010,My invoice shows an incorrect amount. I should have been billed 149 but was charged 58.,Billing,Medium
+TKT-2178,How many team members can I add on the Business plan?,General Query,Low
+TKT-1828,I'm locked out of my account after too many failed login attempts.,Account,High
+TKT-1932,Is there a free trial available for the Enterprise plan?,General Query,Low
+TKT-1399,The webhook I configured is not receiving any events.,Technical Issue,High
+TKT-1464,The search functionality returns no results even for exact matches.,Technical Issue,Low
+TKT-1567,My account shows 0 storage used but I've uploaded hundreds of files.,Technical Issue,Medium
+TKT-1712,Please provide all the data stored about me under GDPR request.,Account,High
+TKT-1713,How do I add a team member to my account?,Account,Medium
+TKT-2146,How many team members can I add on the Business plan?,General Query,Medium
+TKT-1583,API calls are returning 500 errors intermittently since yesterday.,Technical Issue,High
+TKT-2126,How many team members can I add on the Business plan?,General Query,Low
+TKT-1185,I'm being charged for a service I never signed up for. Please investigate.,Billing,High
+TKT-1141,Can you explain the unexpected charge of $99 on my account?,Billing,High
+TKT-1032,There's a foreign transaction fee on my bill that shouldn't be there.,Billing,Medium
+TKT-2061,Can I use your service in multiple countries simultaneously?,General Query,Low
+TKT-1411,My data export is failing with the error: 'Timeout exceeded'.,Technical Issue,Medium
+TKT-1831,I want to delete my account and all associated data permanently.,Account,High
